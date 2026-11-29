@@ -1,0 +1,11 @@
+target/
+.mvn/wrapper/maven-wrapper.jar
+.idea/
+*.iml
+.vscode/
+.env
+*.log
+.DS_Store
+
+# Llaves SSH de AWS: nunca al repo
+*.pem
