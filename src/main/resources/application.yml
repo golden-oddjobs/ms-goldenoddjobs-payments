@@ -12,6 +12,7 @@ spring:
     password: ${SUPABASE_DB_PASSWORD:postgres}
     hikari:
       maximum-pool-size: 3
+      minimum-idle: 1
   jpa:
     hibernate:
       # The compra table is created by SQL (db/supabase-purchase-flow.sql); this service only reads it.
